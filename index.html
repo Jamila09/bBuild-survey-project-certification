@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <h1 id="title">J. Wellness reader survey</h1>
+    <p id="description">Help us make the No-Gym Reset Series even better — tell us what's working and what you'd like to see next.</p>
+    <form id="survey-form">
+      <input type="text" id="name" name="name" placeholder="J.Wellness" required></input>
+      <input type="email" id="email" placeholder="Email"required></input>
+      <input type="number" id="number" placeholder="Age" min="10" max="30"></input>
+      <label id="name-label" >Name</label>
+      <label id="email-label">Email</label>
+      <label id="number-label">Age</label>
+      <select id="dropdown">
+         <option>Social Media</option>
+  <option>Friend Referral</option>
+  <option>Google Search</option>
+      </select>
+      <input type="radio" id="rating-yes" name="rating" value="yes"></input>
+       <input type="radio" id="rating-no" name="rating" value="no"></input>
+       <label for="topic-menopause">Menopause tips</label>
+<input type="checkbox" id="topic-menopause" name="topics" value="menopause">
+
+<label for="topic-nutrition">Nutrition guidance</label>
+<input type="checkbox" id="topic-nutrition" name="topics" value="nutrition">
+
+<label for="topic-mindset">Mindset & habits</label>
+<input type="checkbox" id="topic-mindset" name="topics" value="mindset">
+<label for="comments">Any comments or suggestions?</label>
+<textarea id="comments" name="comments" rows="5" cols="40"></textarea>
+<button id="submit" type="submit">Submit</button>
+    </form>
+    
+  </body>
+</html>
